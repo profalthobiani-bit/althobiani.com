@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dr. FIRST LAST — Division of Pulmonary, Critical Care and Sleep Medicine</title>
+  <meta name="description" content="Official profile of Dr. FIRST LAST — roles, biography, education & training, honors, and publications." />
+  <meta property="og:title" content="Dr. FIRST LAST — Faculty Profile" />
+  <meta property="og:description" content="Roles, contact, biography, education, honors, and publications." />
+  <meta property="og:type" content="profile" />
+  <meta name="theme-color" content="#0c3b66" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand:#0c3b66; /* deep blue */
+      --brand-2:#155a9c;
+      --bg:#f7fafc;
+      --fg:#0c1b2a;
+      --muted:#5b7186;
+      --card:#ffffff;
+      --ring: rgba(12,59,102,.2);
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, 'Helvetica Neue', Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+      color: var(--fg);
+      background: linear-gradient(180deg, #f9fbff 0%, #fff 40%);
+    }
+    a { color: var(--brand-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    /* Header */
+    .skip-link{ position:absolute; top:-40px; left:0; background:#000; color:#fff; padding:8px 12px; z-index:9999;}
+    .skip-link:focus{ top:0; }
+    header {
+      position: sticky; top: 0; z-index: 50; backdrop-filter: saturate(180%) blur(8px);
+      background: rgba(255,255,255,.85); border-bottom: 1px solid #e8eef5;
+    }
+    .hdr { display:flex; align-items:center; gap:16px; padding: 14px 0; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight: 700; color: var(--brand); letter-spacing:.2px; }
+    .brand .logo { width: 36px; height: 36px; border-radius: 8px; background: radial-gradient(110% 110% at 10% 10%, #2e7cc9, #0c3b66); display:grid; place-items:center; color:#fff; font-weight:700; }
+    .nav { margin-left:auto; display:flex; gap:16px; flex-wrap:wrap; }
+    .nav a { padding:8px 10px; border-radius: 10px; }
+    .nav a[aria-current="page"]{ background:#e8f2ff; color:var(--brand); font-weight:600; }
+    .search { position: relative; }
+    .search input { border:1px solid #e0e7ef; border-radius:10px; padding:8px 36px 8px 12px; }
+    .search svg { position:absolute; right:10px; top:50%; transform: translateY(-50%); opacity:.6; }
+
+    /* Hero */
+    .hero { padding: 40px 0 16px; }
+    .breadcrumbs { font-size: 13px; color: var(--muted); display:flex; gap:6px; flex-wrap:wrap; }
+    .breadcrumbs a { color: var(--muted); }
+    .page-title { display:flex; align-items:flex-start; gap:18px; margin-top:12px; }
+    .avatar { width: 96px; height: 96px; border-radius: 12px; background:#dbe7f5 url('PHOTO_URL.jpg') center/cover no-repeat; border:1px solid #e1e8f0; }
+    .title-wrap h1 { margin:0; font-size: 32px; letter-spacing:.2px; }
+    .title-wrap .sub { color: var(--muted); margin-top:6px; }
+
+    /* Layout */
+    .layout { display:grid; grid-template-columns: 280px 1fr; gap: 28px; }
+    @media (max-width: 980px){ .layout { grid-template-columns: 1fr; } .outline { position: static; top: auto; } }
+
+    /* Outline */
+    .outline { position:sticky; top:88px; align-self:start; background:var(--card); border:1px solid #e7eef6; border-radius:14px; padding:16px; box-shadow: 0 1px 0 rgba(12,59,102,.05); }
+    .outline h2 { font-size:15px; margin:0 0 10px; color: var(--brand); }
+    .outline ol { list-style: none; padding:0; margin:0; display:grid; gap:8px; }
+    .outline a { display:block; padding:8px 10px; border-radius:10px; color:#2a3a4d; }
+    .outline a.active, .outline a:hover { background:#f0f6ff; color:var(--brand); font-weight:600; }
+
+    /* Cards */
+    .card { background: var(--card); border:1px solid #e7eef6; border-radius:14px; padding:18px; box-shadow: 0 1px 0 rgba(12,59,102,.05); }
+    .grid { display:grid; gap: 18px; }
+    .grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 800px){ .grid.cols-2{ grid-template-columns: 1fr; } }
+
+    .section { scroll-margin-top: 96px; }
+    .section h2 { margin: 0 0 8px; font-size: 22px; }
+    .muted { color: var(--muted); }
+
+    .roles { display:grid; gap: 10px; }
+    .role-tag { display:inline-flex; align-items:center; gap:8px; background:#f6fafe; border:1px solid #e7eef6; color:#274a6f; padding:6px 10px; border-radius:999px; font-size:13px; }
+
+    .contact { display:grid; gap:8px; font-size:15px; }
+    .contact a { word-break: break-word; }
+
+    .list-tight { line-height: 1.5; padding-left: 18px; }
+    .list-tight li { margin: 6px 0; }
+
+    .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--muted); }
+
+    .footer { margin: 32px 0 48px; text-align:center; color: var(--muted); font-size: 14px; }
+
+    /* Utilities */
+    .btn { display:inline-flex; align-items:center; gap:8px; background: var(--brand); color:#fff; padding:10px 14px; border-radius: 10px; border:0; cursor:pointer; box-shadow: 0 6px 14px -6px var(--ring); }
+    .btn.secondary { background:#eef5ff; color: var(--brand); }
+    .tag { display:inline-block; padding:4px 10px; border-radius:999px; background:#eef5ff; color:var(--brand); font-weight:600; font-size:12px; }
+    .split { display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+
+    /* Print */
+    @media print {
+      header, .outline, .breadcrumbs, .footer, .btn { display: none !important; }
+      .layout { display:block; }
+      .card { border:0; box-shadow:none; padding:0; }
+      body { background: #fff; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <div class="container hdr">
+      <div class="brand" aria-label="Division of Pulmonary, Critical Care and Sleep Medicine">
+        <div class="logo" aria-hidden="true">RT</div>
+        <div>Division of Pulmonary, Critical Care & Sleep Medicine</div>
+      </div>
+      <nav class="nav" aria-label="Primary">
+        <a href="#" aria-current="page">People</a>
+        <a href="#biography">Biography</a>
+        <a href="#education">Education</a>
+        <a href="#honors">Honors</a>
+        <a href="#publications">Publications</a>
+      </nav>
+      <form class="search" role="search" aria-label="Search site" onsubmit="event.preventDefault(); alert('Search is decorative in this template.');">
+        <label class="visually-hidden" for="q">Search</label>
+        <input id="q" name="q" type="search" placeholder="Search" />
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </form>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <!-- Breadcrumbs -->
+    <div class="hero">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="#">Home</a>
+        <span aria-hidden="true">›</span>
+        <a href="#">People</a>
+        <span aria-hidden="true">›</span>
+        <span aria-current="page">Faculty</span>
+      </nav>
+
+      <!-- Title / Identity -->
+      <div class="page-title">
+        <div class="avatar" role="img" aria-label="Portrait of Dr. FIRST LAST"></div>
+        <div class="title-wrap">
+          <h1>Dr. FIRST LAST <span class="tag">MD, PhD</span></h1>
+          <div class="sub">Division of Pulmonary, Critical Care & Sleep Medicine</div>
+          <div class="split" style="margin-top:10px">
+            <button class="btn" onclick="window.print()" title="Print profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M6 9V4h12v5M6 18H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M6 14h12v6H6v-6Z" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>
+              Print
+            </button>
+            <a class="btn secondary" href="#" download title="Download vCard (placeholder)">Download vCard</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Two-column layout -->
+    <div class="layout" role="presentation">
+      <!-- Page outline -->
+      <aside class="outline" aria-label="Page outline">
+        <h2>Page outline</h2>
+        <ol>
+          <li><a class="toc" href="#contact">Contact</a></li>
+          <li><a class="toc" href="#appointments">Appointments</a></li>
+          <li><a class="toc" href="#biography">Biography</a></li>
+          <li><a class="toc" href="#education">Education & Training</a></li>
+          <li><a class="toc" href="#honors">Honors</a></li>
+          <li><a class="toc" href="#publications">Publications</a></li>
+        </ol>
+      </aside>
+
+      <!-- Main content column -->
+      <div class="grid" style="margin-bottom:28px;">
+
+        <!-- CONTACT -->
+        <section class="card section" id="contact" aria-labelledby="contact-h">
+          <h2 id="contact-h">Contact</h2>
+          <div class="grid cols-2">
+            <div class="contact">
+              <div><strong>Phone</strong><br><a href="tel:+10000000000">(000) 000‑0000</a></div>
+              <div><strong>Email</strong><br><a href="mailto:name@university.edu">name@university.edu</a></div>
+              <div><strong>Fax</strong><br>(000) 000‑0000</div>
+            </div>
+            <div class="contact">
+              <div><strong>Primary location</strong><br>
+                University Hospital<br>
+                Health Sciences Building<br>
+                123 University Avenue<br>
+                Campus Box 000000<br>
+                City, ST 00000‑0000
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- APPOINTMENTS -->
+        <section class="card section" id="appointments" aria-labelledby="appointments-h">
+          <h2 id="appointments-h">Academic & Professional Appointments</h2>
+          <div class="grid cols-2">
+            <div>
+              <div class="kicker">Academic</div>
+              <ul class="list-tight">
+                <li>Professor, Division of Pulmonary, Critical Care & Sleep Medicine</li>
+                <li>Adjunct Professor, Department of XYZ</li>
+              </ul>
+            </div>
+            <div>
+              <div class="kicker">Professional</div>
+              <ul class="list-tight">
+                <li>Director, Center for Interstitial Lung Diseases (ILD)</li>
+                <li>Co‑Director, Scleroderma Clinic</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- BIOGRAPHY -->
+        <section class="card section" id="biography" aria-labelledby="bio-h">
+          <h2 id="bio-h">Biography</h2>
+          <p>
+            Dr. FIRST LAST is a <em>YOUR TITLE</em> with a clinical and scientific focus on interstitial lung diseases (ILD), idiopathic interstitial pneumonias (IIP), rheumatological lung disease, sarcoidosis, and idiopathic pulmonary fibrosis (IPF). He/She has served in leadership roles across clinical services, guideline development, and multi‑centre trials, and remains an active patient advocate.
+          </p>
+          <p>
+            Over the past 20+ years, Dr. LAST has led translational and clinical studies spanning diagnostics, prognostication, and therapeutics in pulmonary fibrosis and related conditions. He/She has authored more than NNN peer‑reviewed publications and XX book chapters, and serves on editorial boards and international guideline committees.
+          </p>
+          <p class="muted">Replace this paragraph with a concise, patient‑friendly summary (3–4 sentences) plus a research‑focused paragraph (3–5 sentences).</p>
+        </section>
+
+        <!-- EDUCATION & TRAINING -->
+        <section class="card section" id="education" aria-labelledby="edu-h">
+          <h2 id="edu-h">Education & Training</h2>
+          <ul class="list-tight">
+            <li>PhD, Institution, Field (YEAR)</li>
+            <li>Fellowship, Pulmonary & Critical Care Medicine, Institution (YEAR)</li>
+            <li>Residency, Internal Medicine, Institution (YEAR)</li>
+            <li>MD, Institution (YEAR)</li>
+            <li>Internship/House Officer, Institution (YEAR)</li>
+          </ul>
+        </section>
+
+        <!-- HONORS -->
+        <section class="card section" id="honors" aria-labelledby="honors-h">
+          <h2 id="honors-h">Honors & Recognitions</h2>
+          <ul class="list-tight">
+            <li>Highly Cited Researcher, Clarivate Web of Science (YEAR–YEAR)</li>
+            <li>Best Doctors, City Magazine (YEAR–YEAR)</li>
+            <li>National Institutes of Health, Research Service Award (YEAR–YEAR)</li>
+            <li>Editorial Board, Journal Name (YEAR–YEAR)</li>
+          </ul>
+        </section>
+
+        <!-- PUBLICATIONS -->
+        <section class="card section" id="publications" aria-labelledby="pubs-h">
+          <h2 id="pubs-h">Publications</h2>
+          <p>
+            Browse selected publications on <a href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar</a> or view the full <a href="#" target="_blank" rel="noopener">PubMed bibliography</a>.
+          </p>
+          <details>
+            <summary><strong>Recent highlights</strong> (expand)</summary>
+            <ul class="list-tight">
+              <li>Lastname F, Lastname S. Title of study. <em>Journal</em>. YEAR;VOL:PP–PP. doi:DOI</li>
+              <li>Lastname F, Lastname S. Title of study. <em>Journal</em>. YEAR;VOL:PP–PP. doi:DOI</li>
+              <li>Lastname F, Lastname S. Title of study. <em>Journal</em>. YEAR;VOL:PP–PP. doi:DOI</li>
+            </ul>
+          </details>
+        </section>
+
+      </div>
+    </div>
+
+    <section class="footer">
+      © <span id="year"></span> YOUR INSTITUTION • Division of Pulmonary, Critical Care & Sleep Medicine
+    </section>
+  </main>
+
+  <!-- JSON-LD structured data (fill in when personalising) -->
+  <script type="application/ld+json" id="person-json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dr. FIRST LAST",
+    "jobTitle": "Professor of Pulmonary, Critical Care & Sleep Medicine",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "YOUR INSTITUTION",
+      "department": "Division of Pulmonary, Critical Care & Sleep Medicine"
+    },
+    "email": "mailto:name@university.edu",
+    "telephone": "+10000000000",
+    "image": "PHOTO_URL.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Health Sciences Building, 123 University Avenue, Campus Box 000000",
+      "addressLocality": "City",
+      "addressRegion": "ST",
+      "postalCode": "00000",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://scholar.google.com/",
+      "https://orcid.org/0000-0000-0000-0000",
+      "https://www.linkedin.com/"
+    ]
+  }
+  </script>
+
+  <script>
+    // Current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple TOC active state on scroll
+    const links = Array.from(document.querySelectorAll('.toc'));
+    const sections = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const onScroll = () => {
+      let idx = 0;
+      const offset = 120;
+      for (let i = 0; i < sections.length; i++) {
+        const rect = sections[i].getBoundingClientRect();
+        if (rect.top - offset <= 0) idx = i; else break;
+      }
+      links.forEach(l => l.classList.remove('active'));
+      if (links[idx]) links[idx].classList.add('active');
+    };
+    document.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+</body>
+</html>
